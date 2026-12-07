@@ -1,15 +1,16 @@
 # Wellington Moreira
 
-<!-- Cientista de Dados | IA Generativa & ML | Python/SQL | Finanças & Contabilidade -->
-<!-- Data Scientist | Generative AI | Machine Learning | Data Engineering -->
-
 ![esscova](https://komarev.com/ghpvc/?username=esscova&color=22272e)
 
-Com formação multidisciplinar em Ciência de Dados, tecnologia, negócios e finanças, construo soluções que transformam dados em conhecimento e conhecimento em decisões. Atualmente sou graduando em Ciências Contábeis e cursando MBA em Economia, Finanças e Investimentos.
+Desenvolvo soluções em dados, automação e inteligência artificial aplicadas a problemas reais de negócios, com foco especial em finanças e contabilidade.
 
-`Python` `R` `SQL` `NoSQL` `LangChain` `Scikit-Learn` `TensorFlow` `Airflow` `Docker` `FastAPI`
+Trabalho principalmente com análise de dados, engenharia de dados, Machine Learning e IA Generativa (incluindo LLMs e RAG), sempre buscando transformar dados em informação útil para gestão e decisão.
 
-**Disponível para oportunidades profissionais, parcerias e projetos freelance.**
+Atualmente graduando em Ciências Contábeis e cursando MBA em Economia, Investimentos e Banking.
+
+`Python` `SQL` `R` `LangChain` `Scikit-Learn` `TensorFlow` `Airflow` `Docker` `FastAPI` `NoSQL`
+
+**Aberto a oportunidades profissionais, colaborações e projetos freelance.**
 
 
 <!-- >*"Verba volant, scripta manent."* -->
